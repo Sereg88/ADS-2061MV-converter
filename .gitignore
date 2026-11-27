@@ -5,3 +5,4 @@
 !.gitignore
 !README.md
 !bin2csv.py
+!csv_viewer.html
